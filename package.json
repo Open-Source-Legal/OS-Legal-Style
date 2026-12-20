@@ -1,7 +1,7 @@
 {
   "name": "@os-legal/ui",
   "version": "0.1.22",
-  "description": "React component library for OpenContracts design system",
+  "description": "React component library and design system for the Open Source Legal stack",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
@@ -64,7 +64,9 @@
     "ui",
     "opencontracts",
     "legal",
-    "typescript"
+    "typescript",
+    "legaltech",
+    "open-source-legal"
   ],
   "author": "OpenContracts",
   "license": "MIT",
