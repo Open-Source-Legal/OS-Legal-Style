@@ -1,23 +1,13 @@
-# OpenContracts Component Library
+# OS-Legal-Style
 
-A React component library implementing the OpenContracts design system — built around **transparent infrastructure**, **visible connections**, and **warm precision**.
+The React component library and design system of the Open Source Legal stack, published as `@os-legal/ui` — built around **transparent infrastructure**, **visible connections**, and **warm precision**.
 
 ## Installation
 
 ```bash
-npm install github:Open-Source-Legal/OS-Legal-Style
+npm install @os-legal/ui
 # or
-yarn add github:Open-Source-Legal/OS-Legal-Style
-```
-
-Or add to your `package.json`:
-
-```json
-{
-  "dependencies": {
-    "@opencontracts/ui": "github:Open-Source-Legal/OS-Legal-Style"
-  }
-}
+yarn add @os-legal/ui
 ```
 
 ## Setup
@@ -28,7 +18,7 @@ Import the combined styles at your app's root:
 
 ```tsx
 // App.tsx or index.tsx
-import { allStyles } from '@opencontracts/ui';
+import { allStyles } from '@os-legal/ui';
 
 // Inject styles (or use your preferred method)
 const styleEl = document.createElement('style');
@@ -49,7 +39,7 @@ The design system uses Inter for UI and Georgia for headlines:
 ## Usage
 
 ```tsx
-import { Button, Card, CardHeader, CardBody, SearchBox, StatBlock } from '@opencontracts/ui';
+import { Button, Card, CardHeader, CardBody, SearchBox, StatBlock } from '@os-legal/ui';
 
 function App() {
   return (
@@ -346,7 +336,7 @@ import type {
   SearchBoxProps,
   FilterTabsProps,
   CollectionCardProps,
-} from '@opencontracts/ui';
+} from '@os-legal/ui';
 ```
 
 ## Development
@@ -415,6 +405,21 @@ Re-running a failed release uses the workflow from the original release ref,
 so merging a workflow fix does not repair an existing release run. Create a
 new release with a tag containing the fix and an unused package version;
 published npm versions cannot be overwritten.
+
+## Part of the Open Source Legal stack
+
+Open-source infrastructure for legal AI. Each project works on its own, and they are built to fit together. OS-Legal-Style is the design system the stack's interfaces share.
+
+| Layer | Project | What it does |
+| --- | --- | --- |
+| Backend | [OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | Document backend: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP |
+| Parse | [Doc Chipper](https://github.com/Open-Source-Legal/doc-chipper) · [Warp-Ingest](https://github.com/Open-Source-Legal/Warp-Ingest) | PDF, DOCX and text in; text, token layout and structure out |
+| Word | [Docxodus](https://github.com/JSv4/Docxodus) · [Python-Redlines](https://github.com/JSv4/Python-Redlines) | Render, edit and redline .docx with native tracked changes |
+| Extract | [Tabula Razer](https://github.com/Open-Source-Legal/tabula-razer) | Run a fieldset across a corpus and get grounded JSONL per field |
+| Data model | [contract-data-model](https://github.com/Open-Source-Legal/contract-data-model) | Token layers, annotations and relationships as Python types and JSON Schema |
+| Display | [react-contract-annotate](https://github.com/Open-Source-Legal/react-contract-annotate) | Control-free React viewer and annotator for PDF and DOCX |
+
+Recipe: [give an AI agent Word tracked changes](https://opensource.legal/articles/give-an-agent-word-tracked-changes). More projects and guides at [opensource.legal](https://opensource.legal).
 
 ## License
 
